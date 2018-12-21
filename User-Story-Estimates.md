@@ -164,8 +164,7 @@ _As a developer, I want to make an API call to Cordova to ascertain my phones Ge
     * Hard
 
 
-***
-
+<br/>
 
 
 ## Stretch Goal:
