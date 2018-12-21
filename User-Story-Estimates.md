@@ -167,7 +167,7 @@ _As a developer, I want to make an API call to Cordova to ascertain my phones Ge
 <br/>
 
 
-## Stretch Goal:
+### Stretch Goal:
 
 _As a user, I want to be able to add friends to the app so that I can connect with people whom I’ve met at various meetups._ 
 
