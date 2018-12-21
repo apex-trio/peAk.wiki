@@ -2,7 +2,7 @@
 * Emphasize respectful listening. 
 * Work near proximity to one another. 
 * Stand up at 9am and another stand up at 3 / 4pm to get a status check for where we are at the end of the day.
-* Keep an eye on slack and having that open during the workday.
+* Keep an eye on slack and respond in a timely fashion
 
 
 
