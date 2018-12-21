@@ -1,4 +1,4 @@
-# App Users:
+## App Users:
 
 _As a user, I want to be able to see mountain conditions and groups of people visiting ski resorts so that I can connect with other app users._
 
@@ -87,7 +87,7 @@ _As a user, after creating the group, I want to have the ability to edit group d
 
 
 
-# Developers:
+## Developers:
 
 
 _As a developer, I want the flow of the website to make sense, such that the user experience is enjoyable._
