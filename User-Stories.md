@@ -1,4 +1,4 @@
-# App Users
+## App Users
 
 * As a user, I want to be able to see mountain conditions and groups of people visiting ski resorts. Detail view. 
 
@@ -14,7 +14,7 @@
 * As a user, after creating the group, I want to have the ability to edit group details (potentially remove users from group.) 
 
 
-# Developers
+## Developers
 
 * As a developer, I want an object representing representing each user to exist in the database so that I can access and show user profile data. 
 
