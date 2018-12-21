@@ -1,6 +1,6 @@
-App Users:
+# App Users:
 
-As a user, I want to be able to see mountain conditions and groups of people visiting ski resorts so that I can connect with other app users.
+_As a user, I want to be able to see mountain conditions and groups of people visiting ski resorts so that I can connect with other app users._
 
 Discussion
 * Technical approach: 
@@ -10,8 +10,11 @@ Discussion
 * Estimate: 
     * Medium
 
-* 
-As a user, I want to have login access to the application so that I can access application features. 
+
+***
+
+
+_As a user, I want to have login access to the application so that I can access application features. _
 
 Discussion
 * Technical approach:
@@ -20,16 +23,24 @@ Discussion
     * Utilize hashing for passwords
 * Estimate: 
     * Medium / Hard
-* 
-As a user, I want to be able to create groups / trips at specific ski resorts to host snowboard meetups for a given time period. 
+
+
+***
+
+
+_As a user, I want to be able to create groups / trips at specific ski resorts to host snowboard meetups for a given time period. _
 
 Discussion
 * Technical approach:
     * Could use Ajax to efficiently update the page and acquire new group data
 * Estimate:
     * Medium
-* 
-As a user, I want to be able to join groups that aren’t full so that I can connect with other snowboarders and skiers.
+
+
+***
+
+
+_As a user, I want to be able to join groups that aren’t full so that I can connect with other snowboarders and skiers._
 
 Discussion
 * Technical approach:
@@ -38,8 +49,12 @@ Discussion
     * Updates group detail page with relevant profile data
 * Estimate: 
     * Low
-* 
-As a user, I want to have a map of all of the resorts in my general vicinity so that I can pick a place that I want to go. 
+
+
+***
+
+
+_As a user, I want to have a map of all of the resorts in my general vicinity so that I can pick a place that I want to go. _
 
 
 Discussion
@@ -49,8 +64,13 @@ Discussion
     * Receive back a map displaying / highlighting where resorts are
 * Estimate: 
     * Medium / hard
-* 
-As a user, after creating the group, I want to have the ability to edit group details (potentially remove users from group.)
+
+
+
+***
+
+
+_As a user, after creating the group, I want to have the ability to edit group details (potentially remove users from group.)_
 
 
 Discussion
@@ -61,10 +81,12 @@ Discussion
     * Delete the user with matching ID from group / trip database
 * Estimate: 
     * Hard
-Developers:
 
-* 
-As a developer, I want the flow of the website to make sense, such that the user experience is enjoyable. 
+
+# Developers:
+
+
+_As a developer, I want the flow of the website to make sense, such that the user experience is enjoyable. _
 
 
 Discussion
@@ -77,8 +99,12 @@ Discussion
 * Estimate: 
     * Low
 
-* 
-As a developer, I want our database and view progression to have parallel structures so that we can streamline organization of both. 
+
+***
+
+
+
+_As a developer, I want our database and view progression to have parallel structures so that we can streamline organization of both._ 
 
 
 Discussion
@@ -87,10 +113,13 @@ Discussion
     * (Let Spring handle relations as much as we can)
 * Estimate: 
     * Low 
-* 
 
 
-As a developer, I want to use authorization in my website so that non-registered users don’t have access to the things that they shouldn’t. 
+***
+
+
+
+_As a developer, I want to use authorization in my website so that non-registered users don’t have access to the things that they shouldn’t. _
 
 
 Discussion
@@ -103,8 +132,12 @@ Discussion
     * Medium / Hard
 
 
-* 
-As a developer, I want an object representing representing each user to exist in the database so that I can access and show user profile data. 
+
+***
+
+
+
+_As a developer, I want an object representing representing each user to exist in the database so that I can access and show user profile data. _
 
 Discussion
 * Technical approach:
@@ -114,8 +147,11 @@ Discussion
     * Low
 
 
-* 
-As a developer, I want to make an API call to Cordova to ascertain my phones GeoCode location to provide Google Maps and NOAA with correct location data. 
+
+***
+
+
+_As a developer, I want to make an API call to Cordova to ascertain my phones GeoCode location to provide Google Maps and NOAA with correct location data._ 
 
 
 Discussion
@@ -123,9 +159,15 @@ Discussion
     * API queries to Cordova / relevant API that gives us back lat / long of our phone.
 * Estimate: 
     * Hard
-Stretch Goal:
 
-* As a user, I want to be able to add friends to the app so that I can connect with people whom I’ve met at various meetups. 
+
+***
+
+
+
+## Stretch Goal:
+
+_As a user, I want to be able to add friends to the app so that I can connect with people whom I’ve met at various meetups._ 
 
 
 Discussion
