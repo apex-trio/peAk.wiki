@@ -2,7 +2,7 @@
 
 _As a user, I want to be able to see mountain conditions and groups of people visiting ski resorts so that I can connect with other app users._
 
-Discussion
+
 * Technical approach: 
     * Call to weather API
     * Response which we will format and display
@@ -14,9 +14,9 @@ Discussion
 ***
 
 
-_As a user, I want to have login access to the application so that I can access application features. _
+_As a user, I want to have login access to the application so that I can access application features._
 
-Discussion
+
 * Technical approach:
     * Store all users in database 
     * Implement Spring authentication 
@@ -28,9 +28,9 @@ Discussion
 ***
 
 
-_As a user, I want to be able to create groups / trips at specific ski resorts to host snowboard meetups for a given time period. _
+_As a user, I want to be able to create groups / trips at specific ski resorts to host snowboard meetups for a given time period._
 
-Discussion
+
 * Technical approach:
     * Could use Ajax to efficiently update the page and acquire new group data
 * Estimate:
@@ -42,7 +42,7 @@ Discussion
 
 _As a user, I want to be able to join groups that aren’t full so that I can connect with other snowboarders and skiers._
 
-Discussion
+
 * Technical approach:
     * Button that knows that group’s id
     * Takes that user ID and creates a relation in our table
@@ -54,10 +54,10 @@ Discussion
 ***
 
 
-_As a user, I want to have a map of all of the resorts in my general vicinity so that I can pick a place that I want to go. _
+_As a user, I want to have a map of all of the resorts in my general vicinity so that I can pick a place that I want to go._
 
 
-Discussion
+
 * Technical approach:
     * API call to google maps
     * Location information from device
@@ -73,7 +73,6 @@ Discussion
 _As a user, after creating the group, I want to have the ability to edit group details (potentially remove users from group.)_
 
 
-Discussion
 * Technical approach:
     * Request must come from user who created group. (Auth)
     * Graphically — owner of group should have remove option next to users within the group
@@ -86,10 +85,9 @@ Discussion
 # Developers:
 
 
-_As a developer, I want the flow of the website to make sense, such that the user experience is enjoyable. _
+_As a developer, I want the flow of the website to make sense, such that the user experience is enjoyable._
 
 
-Discussion
 
 * Technical approach:
     * Make sure routes go to relevant next page based on user input.
@@ -107,7 +105,7 @@ Discussion
 _As a developer, I want our database and view progression to have parallel structures so that we can streamline organization of both._ 
 
 
-Discussion
+
 * Technical approach:
     * Storyboarding and planning prior to making tables
     * (Let Spring handle relations as much as we can)
@@ -119,10 +117,10 @@ Discussion
 
 
 
-_As a developer, I want to use authorization in my website so that non-registered users don’t have access to the things that they shouldn’t. _
+_As a developer, I want to use authorization in my website so that non-registered users don’t have access to the things that they shouldn’t._
 
 
-Discussion
+
 * Technical approach:
     * No join group button for non-signed in users
     * No sign up for those who are logged in
@@ -137,9 +135,9 @@ Discussion
 
 
 
-_As a developer, I want an object representing representing each user to exist in the database so that I can access and show user profile data. _
+_As a developer, I want an object representing representing each user to exist in the database so that I can access and show user profile data._
 
-Discussion
+
 * Technical approach:
     * Make an object for each user on signup
     * Store that in database
@@ -154,7 +152,7 @@ Discussion
 _As a developer, I want to make an API call to Cordova to ascertain my phones GeoCode location to provide Google Maps and NOAA with correct location data._ 
 
 
-Discussion
+
 * Technical approach:
     * API queries to Cordova / relevant API that gives us back lat / long of our phone.
 * Estimate: 
@@ -170,7 +168,6 @@ Discussion
 _As a user, I want to be able to add friends to the app so that I can connect with people whom I’ve met at various meetups._ 
 
 
-Discussion
 * Technical approach:
     * Groups
     * Every name has a checkbox next to each name and add that to a user database describing friends. 
