@@ -83,7 +83,6 @@ _As a user, after creating the group, I want to have the ability to edit group d
 
 
 
-***
 <br/>
 
 
